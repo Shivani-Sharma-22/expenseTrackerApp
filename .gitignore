@@ -1,0 +1,38 @@
+# Local secrets and environment files
+.env
+.env.*
+!.env.example
+
+# Maven / Java build output
+target/
+**/target/
+build/
+**/build/
+*.class
+
+# Logs
+*.log
+logs/
+**/logs/
+
+# IDE and editor files
+.idea/
+.vscode/
+*.iml
+*.iws
+*.ipr
+.classpath
+.factorypath
+.project
+.settings/
+.apt_generated/
+.springBeans
+.sts4-cache
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Generated helper docs from Spring Initializr
+HELP.md
+**/HELP.md
